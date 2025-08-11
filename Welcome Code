@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char name[50];
+
+    printf("Enter name: ");
+    scanf("%49s", name); // Read name (no spaces)
+
+    if (strcmp(name, "SirHafeez") == 0) {
+        printf("WELCOME %s\n", name);
+    } else {
+        printf("Incorrect name\n");
+    }
+
+    return 0;
+}
